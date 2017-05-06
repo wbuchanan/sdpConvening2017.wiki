@@ -9,4 +9,5 @@ In order to make it easier to find resources we wanted to make the home page of 
   * [Other Information](https://github.com/wbuchanan/sdpConvening2017/wiki/Additional-Resources#other-information-1)
 
 [Installation on Windows](https://github.com/wbuchanan/sdpConvening2017/wiki/Installation-on-Windows-Systems)
+
 [Prework Completion](https://github.com/wbuchanan/sdpConvening2017/wiki/Prework-Completion)

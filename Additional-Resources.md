@@ -21,6 +21,7 @@ Instead of having to search different locations for resources, we wanted to try 
 ## Tutorials
 
 * [Git Immersion](http://gitimmersion.com/index.html)
+* [Learn Git with BitBucket](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
 * [15 Minute Git Intro](https://try.github.io/)
 * [Git Tower Step-by-Step Beginner's Guide](https://www.git-tower.com/learn/git/ebook/en/command-line/appendix/best-practices)
 

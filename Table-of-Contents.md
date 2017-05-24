@@ -11,3 +11,5 @@ In order to make it easier to find resources we wanted to make the home page of 
 [Installation on Windows](https://github.com/wbuchanan/sdpConvening2017/wiki/Installation-on-Windows-Systems)
 
 [Prework Completion](https://github.com/wbuchanan/sdpConvening2017/wiki/Prework-Completion)
+
+[Code Reviews](https://github.com/wbuchanan/sdpConvening2017/wiki/Code-Reviews)
